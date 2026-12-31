@@ -1,0 +1,869 @@
+{
+ "v": 1,
+ "id": "kit-cyber-universe",
+ "name": "Kit Cyber Universe OS",
+ "theme": {
+  "title": "Oxanium",
+  "body": "Instrument Sans",
+  "r": 10,
+  "btn": {
+   "shape": "cut",
+   "look": "solid"
+  },
+  "colors": {
+   "bg": "#060b1a",
+   "surface": "#0d1a36",
+   "text": "#e6f1ff",
+   "dim": "#a9b8d4",
+   "accent": "#22d3ee",
+   "onAccent": "#060b1a",
+   "highlight": "#f5b942",
+   "line": "#1b2b52"
+  }
+ },
+ "pages": [
+  {
+   "id": "htkqqbl",
+   "name": "Kit",
+   "w": 1280,
+   "h": 1560,
+   "vh": 800,
+   "k": 1,
+   "bg": "@bg",
+   "els": [
+    {
+     "id": "fslwaay",
+     "t": "art",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 1560,
+     "lock": true,
+     "kind": "caroiaj"
+    },
+    {
+     "id": "bp6azjs",
+     "t": "icon",
+     "x": 60,
+     "y": 48,
+     "w": 48,
+     "h": 48,
+     "color": "@highlight",
+     "icon": "hourglass"
+    },
+    {
+     "id": "2ajagfy",
+     "t": "text",
+     "x": 124,
+     "y": 46,
+     "w": 800,
+     "h": 50,
+     "size": 38,
+     "weight": 650,
+     "lh": 1.3,
+     "text": "Kit de interfață Cyber Universe",
+     "font": "@title"
+    },
+    {
+     "id": "e70ba9r",
+     "t": "text",
+     "x": 60,
+     "y": 112,
+     "w": 800,
+     "h": 24,
+     "size": 18,
+     "lh": 1.3,
+     "text": "Culorile și piesele din care se construiesc ferestrele sistemului.",
+     "color": "@dim"
+    },
+    {
+     "id": "cwcrbbr",
+     "t": "text",
+     "x": 60,
+     "y": 176,
+     "w": 500,
+     "h": 32,
+     "size": 24,
+     "weight": 650,
+     "lh": 1.3,
+     "text": "Culori",
+     "font": "@title"
+    },
+    {
+     "id": "lowz0ow",
+     "t": "rect",
+     "x": 60,
+     "y": 222,
+     "w": 150,
+     "h": 90,
+     "r": 16,
+     "sw": 1.5,
+     "cut": true,
+     "fill": "@bg",
+     "stroke": "@line"
+    },
+    {
+     "id": "h192xf8",
+     "t": "text",
+     "x": 60,
+     "y": 322,
+     "w": 150,
+     "h": 20,
+     "size": 15,
+     "weight": 600,
+     "lh": 1.3,
+     "text": "Fundal"
+    },
+    {
+     "id": "j63cfw7",
+     "t": "text",
+     "x": 60,
+     "y": 344,
+     "w": 150,
+     "h": 19,
+     "size": 14,
+     "lh": 1.3,
+     "text": "#060b1a",
+     "color": "@dim",
+     "font": "JetBrains Mono"
+    },
+    {
+     "id": "gkk4as3",
+     "t": "rect",
+     "x": 227,
+     "y": 222,
+     "w": 150,
+     "h": 90,
+     "r": 16,
+     "sw": 1.5,
+     "cut": true,
+     "fill": "@surface",
+     "stroke": "@line"
+    },
+    {
+     "id": "bkfljhf",
+     "t": "text",
+     "x": 227,
+     "y": 322,
+     "w": 150,
+     "h": 20,
+     "size": 15,
+     "weight": 600,
+     "lh": 1.3,
+     "text": "Suprafață"
+    },
+    {
+     "id": "ed1pnx3",
+     "t": "text",
+     "x": 227,
+     "y": 344,
+     "w": 150,
+     "h": 19,
+     "size": 14,
+     "lh": 1.3,
+     "text": "#0d1a36",
+     "color": "@dim",
+     "font": "JetBrains Mono"
+    },
+    {
+     "id": "qa9xkrj",
+     "t": "rect",
+     "x": 394,
+     "y": 222,
+     "w": 150,
+     "h": 90,
+     "r": 16,
+     "sw": 1.5,
+     "cut": true,
+     "fill": "@line",
+     "stroke": "@line"
+    },
+    {
+     "id": "qjgu2hf",
+     "t": "text",
+     "x": 394,
+     "y": 322,
+     "w": 150,
+     "h": 20,
+     "size": 15,
+     "weight": 600,
+     "lh": 1.3,
+     "text": "Linii"
+    },
+    {
+     "id": "wjumtom",
+     "t": "text",
+     "x": 394,
+     "y": 344,
+     "w": 150,
+     "h": 19,
+     "size": 14,
+     "lh": 1.3,
+     "text": "#1b2b52",
+     "color": "@dim",
+     "font": "JetBrains Mono"
+    },
+    {
+     "id": "zvemcrt",
+     "t": "rect",
+     "x": 561,
+     "y": 222,
+     "w": 150,
+     "h": 90,
+     "r": 16,
+     "sw": 1.5,
+     "cut": true,
+     "fill": "@text",
+     "stroke": "@line"
+    },
+    {
+     "id": "lvbhste",
+     "t": "text",
+     "x": 561,
+     "y": 322,
+     "w": 150,
+     "h": 20,
+     "size": 15,
+     "weight": 600,
+     "lh": 1.3,
+     "text": "Text"
+    },
+    {
+     "id": "btkgwnj",
+     "t": "text",
+     "x": 561,
+     "y": 344,
+     "w": 150,
+     "h": 19,
+     "size": 14,
+     "lh": 1.3,
+     "text": "#e6f1ff",
+     "color": "@dim",
+     "font": "JetBrains Mono"
+    },
+    {
+     "id": "hg2xe4d",
+     "t": "rect",
+     "x": 728,
+     "y": 222,
+     "w": 150,
+     "h": 90,
+     "r": 16,
+     "sw": 1.5,
+     "cut": true,
+     "fill": "@dim",
+     "stroke": "@line"
+    },
+    {
+     "id": "utk4hs6",
+     "t": "text",
+     "x": 728,
+     "y": 322,
+     "w": 150,
+     "h": 20,
+     "size": 15,
+     "weight": 600,
+     "lh": 1.3,
+     "text": "Text secundar"
+    },
+    {
+     "id": "w8o9qfp",
+     "t": "text",
+     "x": 728,
+     "y": 344,
+     "w": 150,
+     "h": 19,
+     "size": 14,
+     "lh": 1.3,
+     "text": "#a9b8d4",
+     "color": "@dim",
+     "font": "JetBrains Mono"
+    },
+    {
+     "id": "0cgv8mh",
+     "t": "rect",
+     "x": 895,
+     "y": 222,
+     "w": 150,
+     "h": 90,
+     "r": 16,
+     "sw": 1.5,
+     "cut": true,
+     "fill": "@accent",
+     "stroke": "@line"
+    },
+    {
+     "id": "gkztw2u",
+     "t": "text",
+     "x": 895,
+     "y": 322,
+     "w": 150,
+     "h": 20,
+     "size": 15,
+     "weight": 600,
+     "lh": 1.3,
+     "text": "Accent"
+    },
+    {
+     "id": "is0euo6",
+     "t": "text",
+     "x": 895,
+     "y": 344,
+     "w": 150,
+     "h": 19,
+     "size": 14,
+     "lh": 1.3,
+     "text": "#22d3ee",
+     "color": "@dim",
+     "font": "JetBrains Mono"
+    },
+    {
+     "id": "sfbta8x",
+     "t": "rect",
+     "x": 1062,
+     "y": 222,
+     "w": 150,
+     "h": 90,
+     "r": 16,
+     "sw": 1.5,
+     "cut": true,
+     "fill": "@highlight",
+     "stroke": "@line"
+    },
+    {
+     "id": "m4qlxov",
+     "t": "text",
+     "x": 1062,
+     "y": 322,
+     "w": 150,
+     "h": 20,
+     "size": 15,
+     "weight": 600,
+     "lh": 1.3,
+     "text": "Evidențiere"
+    },
+    {
+     "id": "am004nn",
+     "t": "text",
+     "x": 1062,
+     "y": 344,
+     "w": 150,
+     "h": 19,
+     "size": 14,
+     "lh": 1.3,
+     "text": "#f5b942",
+     "color": "@dim",
+     "font": "JetBrains Mono"
+    },
+    {
+     "id": "0dp0gsc",
+     "t": "text",
+     "x": 60,
+     "y": 400,
+     "w": 500,
+     "h": 32,
+     "size": 24,
+     "weight": 650,
+     "lh": 1.3,
+     "text": "Butoane",
+     "font": "@title"
+    },
+    {
+     "id": "yqcxj2h",
+     "t": "button",
+     "x": 60,
+     "y": 446,
+     "w": 178,
+     "h": 50,
+     "text": "Pornește",
+     "look": "solid"
+    },
+    {
+     "id": "pnzjft4",
+     "t": "button",
+     "x": 256,
+     "y": 446,
+     "w": 178,
+     "h": 50,
+     "text": "Contur",
+     "look": "outline"
+    },
+    {
+     "id": "yljy8t6",
+     "t": "button",
+     "x": 452,
+     "y": 446,
+     "w": 178,
+     "h": 50,
+     "text": "Discret",
+     "look": "soft"
+    },
+    {
+     "id": "3j4hxy1",
+     "t": "button",
+     "x": 648,
+     "y": 446,
+     "w": 178,
+     "h": 50,
+     "text": "Luminos",
+     "look": "glow"
+    },
+    {
+     "id": "xc81onu",
+     "t": "button",
+     "x": 844,
+     "y": 446,
+     "w": 178,
+     "h": 50,
+     "text": "Sticlă",
+     "look": "glass"
+    },
+    {
+     "id": "6nnd6ds",
+     "t": "button",
+     "x": 1040,
+     "y": 446,
+     "w": 178,
+     "h": 50,
+     "text": "Doar text",
+     "look": "text"
+    },
+    {
+     "id": "pn7uz4h",
+     "t": "text",
+     "x": 60,
+     "y": 540,
+     "w": 500,
+     "h": 32,
+     "size": 24,
+     "weight": 650,
+     "lh": 1.3,
+     "text": "Câmpuri",
+     "font": "@title"
+    },
+    {
+     "id": "nfpn48v",
+     "t": "input",
+     "x": 60,
+     "y": 586,
+     "w": 360,
+     "h": 78,
+     "text": "De exemplu: Adrian",
+     "label": "Numele utilizatorului",
+     "icon": "user"
+    },
+    {
+     "id": "cg5pp1n",
+     "t": "input",
+     "x": 60,
+     "y": 680,
+     "w": 360,
+     "h": 48,
+     "text": "Caută în sistem",
+     "icon": "search"
+    },
+    {
+     "id": "vmvrw5e",
+     "t": "drop",
+     "x": 60,
+     "y": 746,
+     "w": 360,
+     "h": 48,
+     "sel": 0,
+     "items": [
+      {
+       "t": "Întunecat",
+       "i": "moon"
+      },
+      {
+       "t": "Luminos",
+       "i": "sun"
+      }
+     ]
+    },
+    {
+     "id": "qhvf83s",
+     "t": "toggle",
+     "x": 60,
+     "y": 816,
+     "w": 56,
+     "h": 32,
+     "on": true
+    },
+    {
+     "id": "2ouaapo",
+     "t": "text",
+     "x": 130,
+     "y": 821,
+     "w": 200,
+     "h": 21,
+     "size": 16,
+     "lh": 1.3,
+     "text": "Rețea pornită"
+    },
+    {
+     "id": "p4iruu3",
+     "t": "check",
+     "x": 60,
+     "y": 866,
+     "w": 300,
+     "h": 30,
+     "on": true,
+     "text": "Pornește odată cu sistemul"
+    },
+    {
+     "id": "uhb2pm3",
+     "t": "slider",
+     "x": 60,
+     "y": 912,
+     "w": 360,
+     "h": 32,
+     "val": 64
+    },
+    {
+     "id": "uqjv9xe",
+     "t": "text",
+     "x": 470,
+     "y": 540,
+     "w": 500,
+     "h": 32,
+     "size": 24,
+     "weight": 650,
+     "lh": 1.3,
+     "text": "Meniuri și liste",
+     "font": "@title"
+    },
+    {
+     "id": "qwsx2hq",
+     "t": "menu",
+     "x": 470,
+     "y": 586,
+     "w": 240,
+     "h": 300,
+     "sel": 2,
+     "items": [
+      {
+       "t": "Birou",
+       "i": "file-text"
+      },
+      {
+       "t": "Internet",
+       "i": "globe"
+      },
+      {
+       "t": "Kronos",
+       "i": "hourglass"
+      },
+      {
+       "t": "Sistem",
+       "i": "settings"
+      },
+      {
+       "t": "Jocuri",
+       "i": "gamepad-2"
+      },
+      {
+       "t": "Oprire",
+       "i": "power"
+      }
+     ]
+    },
+    {
+     "id": "wqr0ovp",
+     "t": "list",
+     "x": 740,
+     "y": 586,
+     "w": 480,
+     "h": 300,
+     "items": [
+      {
+       "t": "Discuri",
+       "i": "hard-drive",
+       "d": "Spațiu și stare"
+      },
+      {
+       "t": "Rețea",
+       "i": "wifi",
+       "d": "Conectat",
+       "v": "bună"
+      },
+      {
+       "t": "Copii de rezervă",
+       "i": "package",
+       "d": "Ultima, aseară"
+      },
+      {
+       "t": "Confidențialitate",
+       "i": "shield",
+       "d": "Ce vede fiecare program"
+      }
+     ]
+    },
+    {
+     "id": "mqbp6bf",
+     "t": "seg",
+     "x": 470,
+     "y": 904,
+     "w": 750,
+     "h": 42,
+     "sel": 0,
+     "items": [
+      {
+       "t": "Toate"
+      },
+      {
+       "t": "Deschise"
+      },
+      {
+       "t": "Oprite"
+      }
+     ]
+    },
+    {
+     "id": "1wg2oc4",
+     "t": "text",
+     "x": 60,
+     "y": 1000,
+     "w": 500,
+     "h": 32,
+     "size": 24,
+     "weight": 650,
+     "lh": 1.3,
+     "text": "Ferestre",
+     "font": "@title"
+    },
+    {
+     "id": "dzkrhxb",
+     "t": "window",
+     "x": 60,
+     "y": 1046,
+     "w": 560,
+     "h": 340,
+     "text": "Kronos",
+     "icon": "hourglass"
+    },
+    {
+     "id": "gg4ddm1",
+     "t": "bubble",
+     "x": 330,
+     "y": 1100,
+     "w": 270,
+     "h": 48,
+     "me": true,
+     "text": "Ce ai învățat azi?"
+    },
+    {
+     "id": "yxqg8wt",
+     "t": "bubble",
+     "x": 80,
+     "y": 1166,
+     "w": 340,
+     "h": 68,
+     "text": "Am trecut prin încă un set de texte în română."
+    },
+    {
+     "id": "5rc2emr",
+     "t": "input",
+     "x": 80,
+     "y": 1320,
+     "w": 430,
+     "h": 46,
+     "text": "Scrie-i lui Kronos"
+    },
+    {
+     "id": "3hsurnl",
+     "t": "button",
+     "x": 524,
+     "y": 1320,
+     "w": 76,
+     "h": 46,
+     "text": "",
+     "icon": "send"
+    },
+    {
+     "id": "qn4gn1n",
+     "t": "window",
+     "x": 660,
+     "y": 1046,
+     "w": 560,
+     "h": 340,
+     "text": "Monitor",
+     "icon": "activity"
+    },
+    {
+     "id": "qi5awc5",
+     "t": "text",
+     "x": 686,
+     "y": 1102,
+     "w": 200,
+     "h": 20,
+     "size": 15,
+     "lh": 1.3,
+     "text": "Procesor"
+    },
+    {
+     "id": "6j1ehk1",
+     "t": "text",
+     "x": 1094,
+     "y": 1102,
+     "w": 100,
+     "h": 20,
+     "size": 15,
+     "weight": 650,
+     "lh": 1.3,
+     "text": "34%",
+     "align": "end"
+    },
+    {
+     "id": "h24bifw",
+     "t": "progress",
+     "x": 686,
+     "y": 1128,
+     "w": 508,
+     "h": 8,
+     "val": 34
+    },
+    {
+     "id": "nu61mkz",
+     "t": "text",
+     "x": 686,
+     "y": 1152,
+     "w": 200,
+     "h": 20,
+     "size": 15,
+     "lh": 1.3,
+     "text": "Placa video"
+    },
+    {
+     "id": "8sqwng1",
+     "t": "text",
+     "x": 1094,
+     "y": 1152,
+     "w": 100,
+     "h": 20,
+     "size": 15,
+     "weight": 650,
+     "lh": 1.3,
+     "text": "88%",
+     "align": "end"
+    },
+    {
+     "id": "hp4nulb",
+     "t": "progress",
+     "x": 686,
+     "y": 1178,
+     "w": 508,
+     "h": 8,
+     "val": 88,
+     "fill": "@highlight"
+    },
+    {
+     "id": "z977czx",
+     "t": "text",
+     "x": 686,
+     "y": 1202,
+     "w": 200,
+     "h": 20,
+     "size": 15,
+     "lh": 1.3,
+     "text": "Memorie"
+    },
+    {
+     "id": "t5wtcut",
+     "t": "text",
+     "x": 1094,
+     "y": 1202,
+     "w": 100,
+     "h": 20,
+     "size": 15,
+     "weight": 650,
+     "lh": 1.3,
+     "text": "52%",
+     "align": "end"
+    },
+    {
+     "id": "j3sjmn2",
+     "t": "progress",
+     "x": 686,
+     "y": 1228,
+     "w": 508,
+     "h": 8,
+     "val": 52
+    },
+    {
+     "id": "aq9a6tj",
+     "t": "chart",
+     "x": 686,
+     "y": 1262,
+     "w": 508,
+     "h": 112,
+     "kind": "linie",
+     "items": [
+      {
+       "t": "18:00",
+       "v": "12"
+      },
+      {
+       "t": "19:00",
+       "v": "18"
+      },
+      {
+       "t": "20:00",
+       "v": "15"
+      },
+      {
+       "t": "21:00",
+       "v": "26"
+      },
+      {
+       "t": "22:00",
+       "v": "24"
+      },
+      {
+       "t": "23:00",
+       "v": "34"
+      }
+     ]
+    },
+    {
+     "id": "bvhwc1l",
+     "t": "text",
+     "x": 60,
+     "y": 1424,
+     "w": 500,
+     "h": 32,
+     "size": 24,
+     "weight": 650,
+     "lh": 1.3,
+     "text": "Bara de sistem",
+     "font": "@title"
+    },
+    {
+     "id": "2nszfpg",
+     "t": "taskbar",
+     "x": 60,
+     "y": 1468,
+     "w": 1160,
+     "h": 46,
+     "sel": 0,
+     "items": [
+      {
+       "t": "Kronos",
+       "i": "hourglass"
+      },
+      {
+       "t": "Monitor",
+       "i": "activity"
+      },
+      {
+       "t": "Fișiere",
+       "i": "folder"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "images": {},
+ "at": 1798704964663
+}

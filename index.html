@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<title>Cyber Design</title>
+<meta name="claude:search" content="Editor de design care merge de pe telefon: desenezi cu degetul și formele devin butoane, meniuri și câmpuri. Are șabloane pentru aplicații, pagini web, prezentări și desktop de sistem de operare, stiluri de culori și fonturi, animații, import de imagini și de schițe, export în PDF, imagine, pagină web și cod. Un atelier de design vizual, ca un Figma sau Canva mic, pe fundal bleumarin.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060b1a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="Desenezi interfețe, pagini și prezentări direct de pe telefon.">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<main id="home">
+  <header class="hh"><span class="logo"><i data-ic="pen-tool"></i>Cyber Design</span><button class="ib" data-do="importAny" aria-label="Deschide un fișier"><i data-ic="import"></i></button></header>
+  <section id="pad" aria-label="Zonă de desen. Trage cu degetul un dreptunghi ca să începi.">
+    <svg id="demo" viewBox="0 0 340 200" aria-hidden="true"><path class="d1" d="M62 74C120 68 220 71 279 74C283 92 282 112 279 131C210 135 120 134 61 131C58 112 59 90 62 74"/><g class="d2"><path d="M80 72H280V118L262 132H60V88Z"/><text x="170" y="108">Buton</text></g></svg>
+    <svg id="ink"></svg>
+    <p><b>Desenează aici</b>Un dreptunghi devine buton, un zigzag devine text.</p>
+  </section>
+  <section class="start" id="start"></section>
+  <section id="mine"></section>
+  <section id="tpl"></section>
+  <section id="shared"></section>
+  <footer>Designurile se păstrează pe acest telefon. <span id="where"></span></footer>
+</main>
+<main id="edit" hidden>
+  <header class="eh"><button class="ib" data-do="home" aria-label="Înapoi la designuri"><i data-ic="chevron-left"></i></button><button class="nm" data-do="panel:doc" id="dname"></button><button class="ib" data-do="undo" id="bu" aria-label="Anulează"><i data-ic="undo-2"></i></button><button class="ib" data-do="redo" id="br" aria-label="Refă"><i data-ic="redo-2"></i></button><button class="ib" data-do="play" aria-label="Vezi designul"><i data-ic="play"></i></button><button class="go" data-do="panel:export">Export</button></header>
+  <div id="stage"><div id="paper"></div><svg id="ov"></svg><div id="hint"></div></div>
+  <div id="ctx" class="bar" hidden></div>
+  <nav id="dock" class="bar"></nav>
+  <section id="sheet" hidden><header><h2></h2><button class="ib" data-do="closeSheet" aria-label="Închide"><i data-ic="x"></i></button></header><div id="sb"></div></section>
+</main>
+<div id="play" hidden><div id="stagep"></div><div class="pc"><button class="ib" data-do="stop" aria-label="Închide"><i data-ic="x"></i></button><span id="pn"></span><button class="ib" data-do="prev" aria-label="Pagina dinainte"><i data-ic="chevron-left"></i></button><button class="ib" data-do="next" aria-label="Pagina următoare"><i data-ic="chevron-right"></i></button></div></div>
+<div id="toast" role="status" hidden></div>
+<input type="file" id="fimg" accept="image/*" hidden><input type="file" id="fany" accept="image/*,.json,application/json" hidden>
+<script src="js/icons.js"></script>
+<script src="js/render.js"></script>
+<script src="js/model.js"></script>
+<script src="js/templates.js"></script>
+<script src="js/player.js"></script>
+<script src="js/store.js"></script>
+<script src="js/export.js"></script>
+<script src="js/sketch.js"></script>
+<script src="js/claude.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
